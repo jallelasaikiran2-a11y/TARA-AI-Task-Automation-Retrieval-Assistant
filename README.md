@@ -1,606 +1,312 @@
-# TARA AI OS
+# TARA
 
-<p align="center">
+### Your Autonomous AI Operating System
 
-### The AI Operating System for Autonomous Work
+TARA is an AI operating system that understands objectives, plans solutions, executes work across your computer, remembers everything that matters, and continuously improves over time.
 
-*Observe • Understand • Reason • Execute • Remember • Improve*
-
-**🚧 Currently Under Active Development**
-
-</p>
+Instead of stopping at answers, TARA completes real work.
 
 ---
 
-## Vision
+## What is TARA?
 
-TARA AI OS is an execution-first Artificial Intelligence Operating System designed to transform natural language objectives into real-world outcomes.
+Traditional AI assistants answer questions.
 
-Unlike traditional AI assistants that stop after generating responses, TARA is being built to understand intent, reason about complex objectives, collaborate with specialized AI agents, execute actions across digital environments, verify results, and continuously improve through persistent memory.
+TARA accomplishes objectives.
 
-The long-term vision is to create a unified AI operating layer capable of becoming a persistent digital collaborator for developers, researchers, creators, businesses, and everyday users.
+Whether you're writing software, researching a topic, automating repetitive work, managing projects, or building products, TARA transforms natural language into verified outcomes.
+
+Simply describe what you want.
+
+TARA figures out how to get it done.
 
 ---
 
-# Philosophy
+## What TARA Can Do
 
-TARA follows one principle.
+### Think
 
-> **AI should complete objectives, not just answer questions.**
+Understand complex objectives.
 
-Every request follows the same lifecycle.
+Break large problems into manageable tasks.
+
+Reason through multiple possible approaches.
+
+Choose the most effective strategy.
+
+---
+
+### Build
+
+Generate production-ready code.
+
+Design complete software architectures.
+
+Create APIs, applications, websites, and automation workflows.
+
+Continue existing projects without losing context.
+
+---
+
+### Execute
+
+Interact with your operating system.
+
+Run terminal commands.
+
+Manage files and folders.
+
+Control browsers.
+
+Automate repetitive workflows.
+
+Execute multi-step tasks from beginning to end.
+
+---
+
+### Remember
+
+Maintain long-term memory across conversations.
+
+Remember projects.
+
+Remember preferences.
+
+Recall previous work instantly.
+
+Never lose context between sessions.
+
+---
+
+### Verify
+
+Validate outputs before completion.
+
+Detect failures.
+
+Recover from errors.
+
+Retry intelligently.
+
+Deliver reliable results instead of unfinished work.
+
+---
+
+## How It Works
+
+```text
+You
+
+↓
+
+Describe an objective
+
+↓
+
+TARA understands the goal
+
+↓
+
+Plans the work
+
+↓
+
+Uses the right tools
+
+↓
+
+Executes the task
+
+↓
+
+Verifies the result
+
+↓
+
+Learns from the outcome
+
+↓
+
+Returns the completed objective
+```
+
+---
+
+## Example
+
+Instead of asking:
+
+> "How do I build a FastAPI backend?"
+
+Ask:
+
+> Build a scalable FastAPI backend with JWT authentication, PostgreSQL, Docker support, and API documentation.
+
+TARA will:
+
+- Design the architecture
+- Generate the project
+- Write the code
+- Configure dependencies
+- Run the project
+- Fix build issues
+- Verify the output
+- Remember the project for future sessions
+
+---
+
+## Core Capabilities
+
+- Long-term memory
+- Multi-step reasoning
+- Autonomous planning
+- Local and cloud execution
+- Browser automation
+- Development workflows
+- Project understanding
+- Context-aware conversations
+- Workflow automation
+- Extensible tool ecosystem
+
+---
+
+## Design Principles
+
+### Objective First
+
+Focus on completing goals rather than generating responses.
+
+### Persistent Intelligence
+
+Every interaction contributes to long-term understanding.
+
+### Verification
+
+Nothing is considered complete until it has been validated.
+
+### Modular
+
+Every capability can evolve independently without affecting the rest of the system.
+
+### Local First
+
+Sensitive work remains under your control whenever possible.
+
+---
+
+## Architecture
+
+TARA is built around four fundamental capabilities.
 
 ```text
 Observe
-      ↓
+
+↓
+
 Understand
-      ↓
+
+↓
+
 Reason
-      ↓
-Plan
-      ↓
+
+↓
+
 Execute
-      ↓
+
+↓
+
 Verify
-      ↓
+
+↓
+
 Remember
-      ↓
+
+↓
+
 Improve
 ```
 
----
-
-# AI Operating System Architecture
-
-```
-                        User
-
-                          │
-
-                 Voice Interface
-
-                          │
-
-────────────────────────────────────────────
-
-                     TARA
-
-              AI Operating System
-
-────────────────────────────────────────────
-
-                TARA Orchestrator
-
-        (The ONLY Decision Maker)
-
-                          │
-
-               Capability Registry
-
-        ┌────────────┬─────────────┬─────────────┐
-
-        │            │             │
-
-        ▼            ▼             ▼
-
-   Memory Engine  Specialist   Action Engine
-
-                  AI Agents
-
-```
-
-Every request entering TARA is analyzed by the Orchestrator.
-
-The Orchestrator determines:
-
-- whether memory is required
-- whether reasoning is required
-- whether execution is required
-- whether multiple capabilities should collaborate
-
-No external component decides how a task is completed.
+Every objective follows this lifecycle.
 
 ---
 
-# Core Components
-
-## TARA Orchestrator
-
-The central intelligence of the operating system.
-
-Responsibilities:
-
-- Intent understanding
-- Capability selection
-- Agent coordination
-- Workflow orchestration
-- Response synthesis
-- Context management
-
-The Orchestrator is the only component responsible for routing requests across the system.
-
----
-
-## Capability Registry
-
-The Capability Registry acts as the internal routing layer.
-
-Instead of hardcoding integrations, TARA dynamically selects the most appropriate capability for every objective.
-
-Examples:
-
-```
-Planning
-↓
-
-Specialist Agent
-
--------------------
-
-Research
-↓
-
-Specialist Agent
-
--------------------
-
-Execution
-↓
-
-Action Engine
-
--------------------
-
-Memory
-↓
-
-Memory Engine
-```
-
----
-
-# Specialist AI Agents
-
-TARA's reasoning system consists of specialized AI agents, each designed for a specific domain.
-
-## Alice
-
-Research & Knowledge
-
-- Deep research
-- Information synthesis
-- Knowledge extraction
-- Evidence gathering
-
----
-
-## Nova
+## Use Cases
 
 Software Engineering
 
-- Code generation
-- Refactoring
-- Implementation
-- Software architecture
+- Build applications
+- Refactor codebases
+- Debug production issues
+- Generate documentation
+
+Research
+
+- Deep technical research
+- Competitive analysis
+- Knowledge synthesis
+
+Automation
+
+- Browser automation
+- File management
+- System workflows
+- Development pipelines
+
+Personal Productivity
+
+- Organize projects
+- Continue previous work
+- Remember preferences
+- Complete repetitive tasks
 
 ---
 
-## Sage
+## Why TARA?
 
-Planning & Strategy
+Modern AI is excellent at generating answers.
 
-- Goal decomposition
-- Multi-step planning
-- Decision making
-- Task optimization
+TARA is designed to generate outcomes.
 
----
-
-## Atlas
-
-System Design
-
-- Architecture design
-- Infrastructure planning
-- Technical decisions
+It combines reasoning, execution, memory, and verification into a single persistent system that works alongside you rather than simply responding to prompts.
 
 ---
 
-## Echo
+## Roadmap
 
-Diagnostics
-
-- Debugging
-- Root cause analysis
-- Error investigation
-
----
-
-## Orion
-
-Code Review
-
-- Optimization
-- Performance
-- Security analysis
-- Best practices
-
----
-
-## Iris
-
-Documentation
-
-- Technical writing
-- Documentation generation
-- Knowledge organization
-
----
-
-> More specialized agents will be introduced as TARA evolves.
-
----
-
-# Memory Engine
-
-TARA is designed around persistent intelligence.
-
-Instead of treating every conversation independently, the Memory Engine maintains long-term understanding across sessions.
-
-Memory Layers
-
-### Chronicle
-
-Long-Term Memory
-
----
-
-### Persona
-
-User Preferences
-
----
-
-### Archive
-
-Project Knowledge
-
----
-
-### EchoVault
-
-Conversation History
-
----
-
-### Knowledge Store
-
-Semantic Context Retrieval
-
----
-
-The Memory Engine enables TARA to learn continuously while maintaining context across projects and conversations.
-
----
-
-# Action Engine
-
-The Action Engine transforms reasoning into real-world execution.
-
-Instead of simply generating instructions, TARA performs work.
-
-### Mercury
-
-Browser Operations
-
-- Navigation
-- Automation
-- Web interaction
-
----
-
-### Titan
-
-Desktop Automation
-
-- Desktop control
-- Window management
-- Application interaction
-
----
-
-### Forge
-
-Development Workspace
-
-- Terminal operations
-- Development workflows
-- Environment management
-
----
-
-### Pulse
-
-Application Control
-
-- Installed applications
-- Process management
-- Workflow execution
-
----
-
-### Nexus
-
-Operating System Integration
-
-- File operations
-- Device interaction
-- System capabilities
-
----
-
-### Orbit
-
-Workflow Automation
-
-- Multi-step execution
-- Task orchestration
-- Automation pipelines
-
----
-
-# How TARA Thinks
-
-## General Conversation
-
-```
-User
-
-↓
-
-Understand
-
-↓
-
-Respond
-
-↓
-
-Remember
-```
-
----
-
-## Reasoning
-
-```
-Objective
-
-↓
-
-Orchestrator
-
-↓
-
-Specialist Agent
-
-↓
-
-Reason
-
-↓
-
-Return
-```
-
----
-
-## Execution
-
-```
-Objective
-
-↓
-
-Orchestrator
-
-↓
-
-Action Engine
-
-↓
-
-Execute
-
-↓
-
-Verify
-
-↓
-
-Remember
-```
-
----
-
-## Planning + Execution
-
-```
-Objective
-
-↓
-
-Orchestrator
-
-↓
-
-Specialist Agent
-
-↓
-
-Execution Plan
-
-↓
-
-Action Engine
-
-↓
-
-Verification
-
-↓
-
-Memory
-
-↓
-
-Final Outcome
-```
-
----
-
-# Design Principles
-
-TARA is built around five principles.
-
-## Context First
-
-Understand before acting.
-
----
-
-## Reason Before Execution
-
-Never execute without understanding.
-
----
-
-## Verification
-
-Every completed action should be validated.
-
----
-
-## Persistent Memory
-
-Learn continuously.
-
----
-
-## Modular Intelligence
-
-Every capability should remain independently replaceable.
-
----
-
-# Current Development Status
-
-## Phase 1 — Foundation ✅
-
-- Core AI Architecture
-- Orchestrator
-- Capability Registry
-- Memory Framework
-- Specialist Agent Framework
-- Action Framework
-- AI Routing
-
----
-
-## Phase 2 — Active Development 🚧
-
-Current focus:
-
-- MCP Integration
-- Unified Agent Collaboration
-- Voice Integration
 - Persistent Memory
-- Workflow Intelligence
-- Multi-Agent Coordination
-
----
-
-## Phase 3 — Future 🔮
-
-- Autonomous Engineering
-- Visual Understanding
-- Cross-Platform Desktop Client
-- Multi-Modal Intelligence
+- Autonomous Execution
+- Voice Interface
+- Workflow Automation
+- Desktop Integration
+- Browser Intelligence
+- Multi-Agent Collaboration
 - Plugin Ecosystem
-- Distributed Agent Collaboration
-- Autonomous Objective Completion
+- Continuous Learning
 
 ---
 
-# Technology
+## Status
 
-The internal implementation of TARA is intentionally modular.
+TARA is currently under active development.
 
-Core technologies may evolve over time without changing the architecture.
-
-Current stack includes:
-
-- Python
-- FastAPI
-- Model Context Protocol (MCP)
-- Vector Memory
-- Multi-Model AI
-- Modern Automation Frameworks
+The architecture is evolving toward a fully autonomous AI operating system capable of understanding, executing, verifying, and continuously improving complex objectives.
 
 ---
 
-# Project Status
+## Contributing
 
-> **TARA is currently under active development.**
-
-The architecture presented here represents the long-term direction of the project.
-
-Interfaces, APIs, and internal implementations may evolve as the operating system matures.
+Contributions, ideas, discussions, and architectural feedback are welcome.
 
 ---
 
-# Roadmap
-
-Core Architecture             ████████████████████ 100%
-
-Persistent Memory             ███████████████████░ 95%
-
-Specialized Agents            ███████████████████░ 95%
-
-Execution Framework           ███████████████████░ 95%
-
-AI Orchestrator               ███████████████████░ 90%
-
-Capability Registry           ██████████████████░░ 85%
-
-MCP Ecosystem                 ███████████░░░░░░░░ 55%
-
-Unified Voice Platform        ██████████░░░░░░░░░ 50%
-
-AI Operating System           █████████████░░░░░░ 70%
-
-# Contributing
-
-TARA is an experimental AI Operating System currently under active development.
-
-Contributions, discussions, ideas, and architectural feedback are welcome.
-
----
-
-# License
+## License
 
 MIT License
 
 ---
 
-<p align="center">
+# TARA
 
-### TARA AI OS
+**Think. Plan. Execute. Verify. Remember.**
 
-**Observe. Reason. Execute. Remember. Improve.**
-
-*"The future of AI is not answering questions.*
-
-*The future of AI is accomplishing objectives."*
-
-</p>
+*A truly autonomous AI operating system.*
